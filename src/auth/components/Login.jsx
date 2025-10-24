@@ -3,6 +3,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../hooks/useAuth';
 import authService from '../services/authService';
 
+
 const Login = () => {
   const [username, setUsername] = useState('');
   const [password, setPassword] = useState('');
@@ -32,7 +33,7 @@ const Login = () => {
       
 
       if (roles.includes('ROLE_SUPERUSUARIO')) {
-        navigate('/solicitudes'); // Panel de aprobación
+        navigate('/macroditrito'); // Panel de aprobación
       } else if (roles.includes('ROLE_ADMINISTRADOR')) {
         navigate('/zonas'); // Admin dashboard
       } else if (roles.includes('ROLE_CLIENTE')) {

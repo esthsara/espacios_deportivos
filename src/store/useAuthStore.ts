@@ -1,4 +1,4 @@
-import { create } from 'zustand'
+/*import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
 
 interface User {
@@ -30,4 +30,4 @@ export const useAuthStore = create<AuthState>()(
     }),
     { name: 'auth-storage' } // se guarda en localStorage
   )
-)
+)*/

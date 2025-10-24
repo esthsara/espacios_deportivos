@@ -1,6 +1,7 @@
 import axios from 'axios';
 
 const API_URL = 'http://localhost:8032/api/auth/';
+
 axios.defaults.withCredentials = true;
 
 const authService = {

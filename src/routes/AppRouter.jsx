@@ -7,8 +7,8 @@ import { AuthProvider } from "../auth/context/AuthContext";
 import ProtectedRoute from "../auth/components/ProtectedRoute";
 
 // Páginas
-/*import MacrodistritoPage from "../features/macrodistritos/pages/MacrodistritoPage";
-import ZonaPage from "../features/zonas/pages/ZonaPage";
+import MacrodistritoPage from "../pages/superuser/MacrodistritoPage";
+/*import ZonaPage from "../features/zonas/pages/ZonaPage";
 import AreadeportivaPage from "../features/areadeportiva/pages/AreadeportivaPage";
 import CanchaPage from "../features/cancha/pages/CanchaPage";
 import EquipamientoPage from "../features/equipamiento/pages/EquipamientoPage";
@@ -67,17 +67,15 @@ function AppRouter() {
           />
 */}
           
-          {/* Rutas solo para admin o superusuario 
+          {/* Rutas solo para admin o superusuario */}
           <Route
-            path="/macrodistritos"
+            path="/macrodistrito"
             element={
               <ProtectedRoute requireAdmin>
-                <DashboardLayout>
                   <MacrodistritoPage />
-                </DashboardLayout>
               </ProtectedRoute>
             }
-          />
+          />{/*
           <Route
             path="/zonas"
             element={

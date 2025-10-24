@@ -1,8 +1,9 @@
 import React, { createContext, useState, useEffect } from 'react';
 import authService from '../services/authService';
 
-export const AuthContext = createContext();
+const AuthContext = createContext();
 
+export default AuthContext;
 export const AuthProvider = ({ children }) => {
   const [currentUser, setCurrentUser] = useState(null);
   const [isLoading, setIsLoading] = useState(true);
@@ -15,6 +16,7 @@ export const AuthProvider = ({ children }) => {
           setCurrentUser(user);
           authService.setupAxiosInterceptors(user.token);
         } catch (error) {
+          console.error("Error al cargar usuario:", error);
           authService.logout();
           setCurrentUser(null);
         }
@@ -32,6 +34,7 @@ export const AuthProvider = ({ children }) => {
       authService.setupAxiosInterceptors(data.token);
       return data;
     } catch (error) {
+      console.error("Error al cargar usuario:", error);
       throw error;
     }
   };

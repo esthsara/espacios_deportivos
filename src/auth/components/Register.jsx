@@ -7,7 +7,7 @@ const Register = () => {
     username: '',
     password: '',
     email: '',
-    rolSolicitado: 'ROL_ADMINISTRADOR', //aqui deberia ser cliente no
+    rolSolicitado: 'ROLE_ADMINISTRADOR', //aqui deberia ser cliente no
     nombre: '',
     apellidoPaterno: '',
     apellidoMaterno: '',
@@ -41,7 +41,7 @@ const Register = () => {
         username: '',
         password: '',
         email: '',
-        rolSolicitado: 'ROL_CLIENTE',
+        rolSolicitado: 'ROLE_CLIENTE',
         nombre: '',
         apellidoPaterno: '',
         apellidoMaterno: '',

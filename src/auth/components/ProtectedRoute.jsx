@@ -58,8 +58,8 @@ const ProtectedRoute = ({
     return <Navigate to="/solicitud" replace />;
   }
 
-  if (requireControl && !roles.includes('ROL_CONTROL')) {
-    console.warn("🔒 Ruta requiere ROL_CONTROL. Redirigiendo.");
+  if (requireControl && !roles.includes('ROLE_CONTROL')) {
+    console.warn("🔒 Ruta requiere ROLE_CONTROL. Redirigiendo.");
     return <Navigate to="/login" replace />;
   }
 
