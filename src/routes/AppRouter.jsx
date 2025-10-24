@@ -5,9 +5,9 @@ import DashboardLayout from "../components/layout/DashboardLayout";
 // Contexto y protección
 import { AuthProvider } from "../auth/context/AuthContext";
 import ProtectedRoute from "../auth/components/ProtectedRoute";
-
+//import Layout from "../components/shared/Sidebar";
 // Páginas
-import MacrodistritoPage from "../pages/superuser/MacrodistritoPage";
+import MacrodistritoPage from "../pages/superuser/Macrodistrito/MacrodistritoPage";
 /*import ZonaPage from "../features/zonas/pages/ZonaPage";
 import AreadeportivaPage from "../features/areadeportiva/pages/AreadeportivaPage";
 import CanchaPage from "../features/cancha/pages/CanchaPage";
@@ -72,7 +72,9 @@ function AppRouter() {
             path="/macrodistrito"
             element={
               <ProtectedRoute requireAdmin>
+                {/*<Layout>*/}
                   <MacrodistritoPage />
+                {/*</Layout>*/}
               </ProtectedRoute>
             }
           />{/*

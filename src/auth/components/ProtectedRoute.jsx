@@ -55,7 +55,7 @@ const ProtectedRoute = ({
 
   if (requireClient && !isClient) {
     console.warn("🔒 Ruta requiere CLIENTE. Redirigiendo.");
-    return <Navigate to="/solicitud" replace />;
+    return <Navigate to="/macrodistrito" replace />;
   }
 
   if (requireControl && !roles.includes('ROLE_CONTROL')) {

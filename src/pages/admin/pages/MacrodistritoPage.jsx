@@ -1,12 +1,12 @@
 import React, { useEffect, useState ,useMemo, useCallback} from "react";
 import MacrodistritoForm from "./MacrodistritoForm";
-import macrodistritoService from "../../../api/macroditrito";
-//import "./macrodistritoPage.css";
-import Button from "../../components/ui/Button";
-import SearchBar from "../../components/ui/SearchInput";
+import macrodistritoService from "../../../api/macrodistritoApi";
+import "./macrodistritoPage.css";
+import Button from "../../../components/ui/Button";
+import SearchBar from "../../../components/ui/SearchInput";
 import { Plus , Eye, Edit3, Trash2  } from "lucide-react";
 
-import CRUDTable from "../../components/ui/CRUDTable";
+import CRUDTable from "../../../components/ui/CRUDTable";
 
 export default function MacrodistritoPage() {
   const [items, setItems] = useState([]);
@@ -216,4 +216,3 @@ export default function MacrodistritoPage() {
     </div>
   );
 }
-

@@ -33,7 +33,7 @@ const Login = () => {
       
 
       if (roles.includes('ROLE_SUPERUSUARIO')) {
-        navigate('/macroditrito'); // Panel de aprobación
+        navigate('/macrodistrito'); // Panel de aprobación
       } else if (roles.includes('ROLE_ADMINISTRADOR')) {
         navigate('/zonas'); // Admin dashboard
       } else if (roles.includes('ROLE_CLIENTE')) {
