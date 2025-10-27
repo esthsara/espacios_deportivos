@@ -32,11 +32,11 @@ const Login = () => {
       const roles = response.roles || [];
       
 
-      if (roles.includes('ROLE_SUPERUSUARIO')) {
-        navigate('/macrodistrito'); // Panel de aprobación
-      } else if (roles.includes('ROLE_ADMINISTRADOR')) {
+      if (roles.includes('ROL_SUPERUSUARIO')) {
+        navigate('/admin'); // Panel de aprobación
+      } else if (roles.includes('ROL_ADMINISTRADOR')) {
         navigate('/zonas'); // Admin dashboard
-      } else if (roles.includes('ROLE_CLIENTE')) {
+      } else if (roles.includes('ROL_CLIENTE')) {
         navigate('/zonas'); // Cliente solo ve canchas
       } else {
         setError('Tu cuenta no tiene un rol válido');

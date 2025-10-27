@@ -26,6 +26,12 @@ import AdministradorPage from "../features/personas/pages/AdministradorPage";
 import UsuarioControlPage from "../features/personas/pages/UsuarioControlPage";
 import InvitadoPage from "../features/personas/pages/InvitadoPage";*/
 
+
+//ADMINISTRADORA
+import SidebarDrawer from "../components/mui/admin/SidebarDrawer";
+import AdminLayout from "../pages/admin/AdminLayout";
+import MiAreaPage from "../pages/admin/pages/mi_area/MiAreaPage";
+
 function AppRouter() {
   return (
     <AuthProvider>
@@ -68,6 +74,19 @@ function AppRouter() {
 */}
           
           {/* Rutas solo para admin o superusuario */}
+
+      <Route
+        path="/admin"
+        element={
+          <ProtectedRoute requireAdmin>
+            <AdminLayout />
+          </ProtectedRoute>
+        }
+      >
+        <Route path="mi_area" element={<MiAreaPage />} />
+      </Route>
+
+
           <Route
             path="/macrodistrito"
             element={
